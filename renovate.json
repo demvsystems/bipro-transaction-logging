@@ -3,6 +3,9 @@
   "extends": [
     "config:best-practices"
   ],
+  "constraints": {
+    "php": "~8.3.0"
+  },
   "packageRules": [
     {
       "matchDatasources": ["docker"],
