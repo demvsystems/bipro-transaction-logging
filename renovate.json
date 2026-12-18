@@ -4,7 +4,7 @@
     "config:best-practices"
   ],
   "constraints": {
-    "php": "~8.3.0"
+    "php": "~8.6.0"
   },
   "packageRules": [
     {
